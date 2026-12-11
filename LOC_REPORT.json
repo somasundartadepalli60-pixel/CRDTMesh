@@ -1,0 +1,21 @@
+{
+  "physical_loc": 60747,
+  "generated_test_loc": 60005,
+  "other_source_loc": 742,
+  "files": {
+    "run.py": 20,
+    "generate_tests.py": 17,
+    "crdtmesh/store.py": 47,
+    "crdtmesh/codec.py": 153,
+    "crdtmesh/crdt.py": 98,
+    "crdtmesh/node.py": 98,
+    "crdtmesh/__init__.py": 2,
+    "crdtmesh/mesh.py": 166,
+    "tests/test_core.py": 65,
+    "tests/test_generated_codec.py": 60005,
+    "web/index.html": 23,
+    "web/style.css": 13,
+    "web/app.js": 40
+  },
+  "method": "Physical lines including blanks and comments; generated tests are repetitive."
+}

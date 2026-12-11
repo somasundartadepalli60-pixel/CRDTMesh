@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRDTMesh</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><h1>CRDTMesh</h1><span id="status" class="pill">connecting…</span></header>
+<main>
+  <section class="card wide"><h2>Collaborative text <small>(RGA CRDT)</small></h2>
+    <label>Document <input id="doc" value="main"></label>
+    <textarea id="text" rows="10" placeholder="Type here — edits merge with every peer, even after offline work."></textarea></section>
+  <section class="card"><h2>Counter <small>(PN-counter)</small></h2>
+    <div class="big" id="count">0</div>
+    <button id="inc">+1</button> <button id="dec">−1</button></section>
+  <section class="card"><h2>Fields <small>(LWW map)</small></h2>
+    <div class="row"><input id="fk" placeholder="key"><input id="fv" placeholder="value"><button id="fset">Set</button></div>
+    <ul id="fields"></ul></section>
+  <section class="card"><h2>Tags <small>(OR-set)</small></h2>
+    <div class="row"><input id="sv" placeholder="tag"><button id="sadd">Add</button></div>
+    <ul id="tags"></ul></section>
+  <section class="card"><h2>Mesh peers</h2>
+    <div class="row"><input id="pu" placeholder="http://host:port"><button id="padd">Connect</button></div>
+    <ul id="peers"></ul><pre id="vv"></pre></section>
+</main><script src="/app.js"></script></body></html>
